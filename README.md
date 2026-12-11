@@ -27,8 +27,15 @@ I enjoy learning new technologies, building projects, and turning ideas into pra
 
 <div align="center">
   <a href="https://github.com/Tiago-MdrS">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Tiago-MdrS&show_icons=true&theme=radical&hide_border=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tiago-MdrS&layout=compact&langs_count=8&theme=radical&hide_border=true"/>
+    <img height="180em"
+      src="https://github-stats-extended.vercel.app/api?username=Tiago-MdrS&show_icons=true&theme=radical&hide_border=true"
+      alt="GitHub Stats"/>
+  </a>
+
+  <a href="https://github.com/Tiago-MdrS">
+    <img height="180em"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tiago-MdrS&layout=compact&langs_count=8&theme=radical&hide_border=true"
+      alt="Most Used Languages"/>
   </a>
 </div>
 
